@@ -89,21 +89,27 @@ We can also compute other statistics, like the maximum, minimum and
 standard deviation.
 
 ```matlab
->> disp('Maximum inflammation:')
->> disp(max(patient_data(:)))
->> disp('Minimum inflammation:')
->> disp(min(patient_data(:)))
->> disp('Standard deviation:')
->> disp(std(patient_data(:)))
+>> max(patient_data(:))
 ```
 
 ```output
-Maximum inflammation:
-20
-Minimum inflammation:
-0
-Standard deviation:
-4.6148
+ans = 20
+```
+
+```matlab
+>> min(patient_data(:))
+```
+
+```output
+ans = 0
+```
+
+```matlab
+>> std(patient_data(:))
+```
+
+```output
+ans = 4.6148
 ```
 
 When analyzing data though, we often want to look at partial statistics,
