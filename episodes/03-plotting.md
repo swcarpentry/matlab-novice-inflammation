@@ -138,7 +138,7 @@ average for each day?
 As the diagram below shows, we want to perform the operation across an
 axis:
 
-![](fig/matlab-operations-across-axes.svg){alt='Operations Across Axes'}
+![](fig/matlab-operations-across-axes.svg){alt='Diagram showing two side-by-side 6-by-4 grids: the left grid has four vertical arrows pointing down through its columns with the label average across axis 1 underneath, and the right grid has six horizontal arrows pointing right across its rows with the label average across axis 2 to the right.'}
 
 To support this, MATLAB allows us to specify the *dimension* we
 want to work on. If we ask for the average across the dimension 1,
@@ -265,7 +265,7 @@ Let's display a heat map of our data:
 >> ylabel('Patient number')
 ```
 
-![](fig/inflammation-heatmap.png){alt='Heat map'}
+![](fig/inflammation-heatmap.png){alt='Heat map titled Inflammation plotting Patient number (1 to 60 on the y-axis) against Day of trial (1 to 40 on the x-axis), with low blue values near 0 at both ends rising to bright yellow values around day 20.'}
 
 The `imagesc` function represents the matrix as a color image. Every
 value in the matrix is *mapped* to a color. Blue regions in this heat map
@@ -287,7 +287,7 @@ Let's take a look at the average inflammation over time:
 >> ylabel('Inflammation')
 ```
 
-![](fig/average-inflammation.png){alt='Average inflammation'}
+![](fig/average-inflammation.png){alt='Line plot titled Daily average inflammation showing Inflammation (0 to 14 on the y-axis) against Day of trial (0 to 40 on the x-axis), rising roughly linearly with small fluctuations from 0 on day 1 to a peak near 13.25 on day 21 and falling back toward 0 by day 40.'}
 
 Here, we have calculated the average per day across all patients then used the `plot` function to display
 a line graph of those values.
@@ -304,7 +304,7 @@ inflammation per day across all patients.
 >> xlabel('Day of trial')
 ```
 
-![](fig/max-inflammation.png){alt='Maximum inflammation'}
+![](fig/max-inflammation.png){alt='Line plot titled Maximum inflammation per day showing Inflammation (0 to 20 on the y-axis) against Day of trial (0 to 40 on the x-axis), forming a straight linear ramp from 0 on day 1 up to 20 on day 21 and straight back down to 1 on day 40.'}
 
 ```matlab
 >> plot(min(patient_data, [], 1))
@@ -313,7 +313,7 @@ inflammation per day across all patients.
 >> xlabel('Day of trial')
 ```
 
-![](fig/min-inflammation.png){alt='Minumum inflammation'}
+![](fig/min-inflammation.png){alt='Line plot titled Minimum inflammation per day showing Inflammation (0 to 5 on the y-axis) against Day of trial (0 to 40 on the x-axis), rising in a staircase pattern from 0 up to 5 on days 18 to 21 and stepping back down to 0 by day 38.'}
 
 Like `mean()`, the functions
 `max()` and `min()` can also operate across a specified dimension of
@@ -389,7 +389,7 @@ parameter indicates the placement on the grid.
 >> xlabel('day')
 ```
 
-![](fig/max-min-subplot.png){alt='Max Min subplot'}
+![](fig/max-min-subplot.png){alt='Two side-by-side line plots with day (0 to 40) on each x-axis: the left plot shows max inflammation forming a straight triangle peaking at 20 on day 21, and the right plot shows min inflammation forming a staircase pattern peaking at 5.'}
 
 Our work so far has convinced us that something is wrong with our
 first data file. We would like to check the other 11 the same way,
