@@ -1,8 +1,6 @@
 ---
-title: 'FIXME'
+title: 'Reference'
 ---
-
-## Glossary
 
 ## Glossary
 
@@ -87,6 +85,11 @@ See also: [while loop](#while-loop).
 
 [function call]{#function-call}
 :   A use of a function in another piece of software.
+
+[function composition]{#function-composition}
+:   Applying one function to the result of another (for example, `f(g(x))`)
+to build more complex operations from simpler, reusable functions.
+See also: [compose](#compose).
 
 [in-place operators]{#in-place-operators}
 :   An operator such as `+=` that provides a shorthand notation for
@@ -189,8 +192,8 @@ by MATLAB's colon operator.
 a [sequence](#sequence) of zero or more characters.
 
 [syntax error]{#syntax-error}
-:   CHECKME: a programming error that occurs when statements are in an order or contain characters
-not expected by the programming language
+:   A programming error that occurs when statements are in an order or contain characters
+not expected by the programming language.
 
 [test oracle]{#test-oracle}
 :   A program, device, data set, or human being
@@ -200,8 +203,13 @@ against which the results of a test can be compared.
 :   The practice of writing unit tests *before* writing the code they test.
 
 [type]{#type}
-:   CHECKME The classification of something in a program (for example, the contents of a variable)
-as a kind of number (e.g. [floating-point](#float), [integer](#integer)), [string](#string), or something else.
+:   The classification of something in a program (for example, the contents of a variable)
+as a kind of number (e.g. [floating-point](#floating-point-number), [integer](#integer)), [string](#string), or something else.
+
+[variable]{#variable}
+:   A named storage location in memory that holds a value (such as a number, array, or string)
+which can be referenced and updated during a program.
+See also: [assign](#assign).
 
 [while loop]{#while-loop}
 :   A loop that keeps executing as long as some condition is true.

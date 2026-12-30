@@ -231,7 +231,7 @@ The range of each time series is represented as a pair of numbers,
 which are the time the interval started and ended.
 The output is the largest range that they all include:
 
-![](fig/matlab-overlapping-ranges.png){alt='Overlapping Ranges'}
+![](fig/matlab-overlapping-ranges.png){alt='Diagram of three horizontal intervals stacked above a horizontal dotted divider line (-3.0 to 5.0, 0.0 to 4.5, and -1.5 to 2.0), with vertical dotted guide lines marking their shared overlap interval from 0.0 to 2.0 shown below the divider.'}
 
 Most novice programmers would solve this problem like this:
 

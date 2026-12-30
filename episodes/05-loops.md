@@ -226,7 +226,7 @@ This process is useful to check your understanding of a program,
 in order to correct mistakes.
 
 This process is illustrated below:
-![](fig/debugger.gif){alt='debugger-demo'}
+![](fig/debugger.gif){alt='Animated screen recording of the MATLAB Editor running even_numbers.m alongside the Workspace and Command Window, setting a red breakpoint on the for-loop line and stepping line by line through the loop while inspecting variable values.'}
 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::

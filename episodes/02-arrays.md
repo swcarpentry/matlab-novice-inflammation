@@ -46,7 +46,7 @@ ans =
 
 We want to access a single value from the matrix:
 
-![](fig/matrix-single-element.svg){alt='Accessing a single value'}
+![](fig/matrix-single-element.svg){alt='An 8-by-8 grid representing the magic matrix M with a single cell highlighted in light blue at row 5, column 6 (value 38).'}
 
 To do that, we must provide
 its [index](../learners/reference.md#index) in parentheses:
@@ -66,7 +66,7 @@ An index like `(5, 6)` selects a single element of
 an array, but we can also access sections of the matrix, or [slices](../learners/reference.md#slice).
 To access a row of values:
 
-![](fig/matrix-row.svg){alt='Accessing a single value'}
+![](fig/matrix-row.svg){alt='An 8-by-8 grid representing the magic matrix M with all 8 cells of row 5 highlighted in light blue (values 32, 34, 35, 29, 28, 38, 39, 25).'}
 
 we can do:
 
@@ -88,7 +88,7 @@ the elements on row `5`, and *all* columns---effectively, the entire row.
 We can also
 select multiple rows,
 
-![](fig/matrix-multi-rows.svg){alt='Accessing multiple rows'}
+![](fig/matrix-multi-rows.svg){alt='An 8-by-8 grid representing the magic matrix M with all columns of rows 1 through 4 highlighted in light blue.'}
 
 ```matlab
 >> M(1:4, :)
@@ -105,7 +105,7 @@ ans =
 
 and columns:
 
-![](fig/matrix-multi-cols.svg){alt='Accessing multiple columns'}
+![](fig/matrix-multi-cols.svg){alt='An 8-by-8 grid representing the magic matrix M with all rows of columns 6 through 8 highlighted in light blue.'}
 
 ```matlab
 >> M(:, 6:end)
@@ -126,7 +126,7 @@ ans =
 
 To select a submatrix,
 
-![](fig/matrix-submatrix.svg){alt='Accessing a submatrix'}
+![](fig/matrix-submatrix.svg){alt='An 8-by-8 grid representing the magic matrix M with the 3-by-3 submatrix spanning rows 4 through 6 and columns 5 through 7 highlighted in light blue.'}
 
 we have to take slices in both dimensions:
 
@@ -147,7 +147,7 @@ We don't have to take all the values in the slice---if we provide
 a [stride](../learners/reference.md#stride). Let's say we want to start with row `2`,
 and subsequently select every third row:
 
-![](fig/matrix-strided-rows.svg){alt='Accessing strided columns'}
+![](fig/matrix-strided-rows.svg){alt='An 8-by-8 grid representing the magic matrix M with every third row starting from row 2 (rows 2, 5, and 8) highlighted in light blue across all columns.'}
 
 ```matlab
 >> M(2:3:end, :)
@@ -163,7 +163,7 @@ ans =
 
 And we can also select values in a "checkerboard",
 
-![](fig/matrix-strided-rowncols.svg){alt='Accessing strided rows and columns'}
+![](fig/matrix-strided-rowncols.svg){alt='An 8-by-8 grid representing the magic matrix M with 12 cells highlighted in light blue in a grid pattern at rows 1, 4, and 7 and columns 2, 4, 6, and 8.'}
 
 by taking appropriate strides in both dimensions:
 

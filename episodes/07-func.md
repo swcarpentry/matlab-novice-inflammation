@@ -53,7 +53,7 @@ Anything following the function definition line is called the *body* of the
 function. The keyword `end` marks the end of the function body, and the
 function won't know about any code after `end`.
 
-![](fig/function_definition.png){alt='function-definition'}
+![](fig/function_definition.png){alt='Annotated MATLAB function header "function ktemp = fahr_to_kelvin(ftemp)" with downward arrows labeling "function" as keyword, "ktemp" as output parameter, "fahr_to_kelvin" as name of the function, and "ftemp" as input parameter.'}
 
 A function can have multiple input and output parameters if required,
 but isn't required to have any of either.
